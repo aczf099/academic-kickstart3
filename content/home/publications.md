@@ -16,7 +16,7 @@ weight: 90
   </span></p>
 
 **Shifting international investment positions globally: A stock-take**  
-Joint with: Annamaria De Crescenzio (OECD) 
+Joint with: Annamaria De Crescenzio (OECD)  
 **WP**: [OECD](https://www.oecd.org/en/publications/shifting-international-investment-positions-globally_e51f4c90-en.html) (2026)   
 
 **Taming the "Capital Flows-Credit Nexus": A Sectoral Approach**  
