@@ -15,6 +15,10 @@ weight: 90
   ***** CAPITAL FLOWS AND CONTROLS *****  
   </span></p>
 
+**Shifting international investment positions globally: A stock-take**  
+Joint with: Annamaria De Crescenzio (OECD) 
+**WP**: [OECD](https://www.oecd.org/en/publications/shifting-international-investment-positions-globally_e51f4c90-en.html) (2026)   
+
 **Taming the "Capital Flows-Credit Nexus": A Sectoral Approach**  
 Joint with: Daniel Carvalho (Banco do Portugal) and Rogelio Mercado (SEACEN)  
 **Journal**: [Open Economies Review](https://link.springer.com/article/10.1007/s11079-024-09762-9?utm_source=rct_congratemailt&utm_medium=email&utm_campaign=nonoa_20240515&utm_content=10.1007/s11079-024-09762-9) (2024)  
